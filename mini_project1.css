@@ -1,0 +1,156 @@
+body{
+     /* width: 1100px; */
+    background-color: #7593af;
+}
+.main{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    height: 30px;
+    width: 1100px;
+    background-color:#476f95;
+    border: 1px solid rgb(131, 176, 191);
+    /* display: flex; */
+   
+    
+}
+#logo{
+    margin-left: 10px;
+    margin-top: 20px;
+     font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 900;
+}
+a{
+    margin-right: 30px;
+    text-decoration: none;
+    color: #d1dbe4;
+}
+button{
+    color: #194a7a;
+    border-radius: 5px;
+    margin-right: 20px;
+}
+.mid{
+    
+    margin-left: 90px;
+    margin-top: 30px;
+    display: inline;
+    height: 600px;
+    width: 600px;
+}
+#first {
+    
+    margin-top: 70px;
+    margin-right: 30px;
+    margin-left: 70px;
+    height: 200px;
+    width: 200px;
+    border: 1px solid #a3b7ca;
+    border-radius: 50%;
+    box-shadow: 2px 2px 5px #476f95;
+
+    
+}
+#second{
+       margin-top: 70px;
+     margin-right: 20px;;
+    height: 200px;
+    width: 200px;
+     border: 1px solid #a3b7ca;
+    border-radius: 50%;
+    box-shadow: 2px 2px 5px #476f95;
+}
+#third{
+      margin-top: 70px;
+     margin-left: 20px;
+    height: 200px;
+    width: 200px;
+    border: 1px solid #a3b7ca;
+    border-radius: 50%;
+    box-shadow: 2px 2px 5px #476f95;
+}
+
+
+#four{
+       margin-top: 10px ;
+     margin-left: 90px;
+      margin-right: 30px;
+    height: 200px;
+    width: 200px;
+    border: 1px solid #a3b7ca;
+    border-radius: 50%;
+     box-shadow: 2px 2px 5px #476f95;
+    /* margin-left: 80px; */
+   
+}
+#five{
+    margin-top: 20px;
+     margin-bottom: 40px;
+     margin-right: 20px;;
+    height: 200px;
+    width: 200px;
+     border: 1px solid #a3b7ca;
+    border-radius: 50%;
+    box-shadow: 2px 2px 5px #476f95;
+}
+#six{
+       margin-top: 20px;
+     margin-left: 20px;
+    height: 200px;
+    width: 200px;
+    border: 1px solid #a3b7ca;
+    border-radius: 50%;
+    box-shadow: 2px 2px 5px #476f95;
+}
+.main #logo:hover{
+    color: black;
+    border: 1px black;
+    box-shadow: 2px 2px 5px #194a7a;
+    transition: 0.2s ease-in-out;
+}
+.main a:hover{
+    color: black;
+    border: 1px black;
+    box-shadow: 2px 2px 5px #194a7a;
+    transition: 0.2s ease-in-out;
+}
+input:hover{
+    color: black;
+    box-shadow: 2px 2px 5px #194a7a;
+    transition: 0.2s ease-in-out;
+}
+button:hover{
+    color: black;
+    border: 1px black;
+    box-shadow: 2px 2px 5px #194a7a;
+    transition: 0.2s ease-in-out;
+}
+#first:hover{
+      border: 1px solid rgb(255, 255, 255);
+     box-shadow: 2px 2px 18px #194a7a;
+    transition: 0.2s ease-in-out;
+}
+#second:hover{
+      border: 1px solid rgb(255, 255, 255);
+     box-shadow: 2px 2px 18px #194a7a;
+    transition: 0.2s ease-in-out;
+}
+#third:hover{
+     border: 1px solid rgb(255, 255, 255);
+     box-shadow: 2px 2px 18px #194a7a;
+    transition: 0.2s ease-in-out;
+}
+#four:hover{
+      border: 1px solid rgb(255, 255, 255);
+     box-shadow: 2px 2px 18px #194a7a;
+    transition: 0.2s ease-in-out;
+}
+#five:hover{
+      border: 1px solid rgb(255, 255, 255);
+     box-shadow: 2px 2px 18px #194a7a;
+    transition: 0.2s ease-in-out;
+}
+#six:hover{
+   border: 1px solid rgb(255, 255, 255);
+    box-shadow: 2px 2px 18px #194a7a;
+    transition: 0.2s ease-in-out;
+}

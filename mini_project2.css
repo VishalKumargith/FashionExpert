@@ -1,0 +1,115 @@
+*{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   
+}
+.main{
+
+    background-color: #F9F3EF;
+    height: 400px;
+    width: 300px;
+    border: 1px solid black;
+    margin: 50px auto;
+    border-radius: 5px;
+}
+.main .head{
+    color: #1B3C53;
+    margin-top: 20px;
+    margin-left: 85px;
+    text-align: center;
+    background-color: #D2C1B6 ;
+    width: 50%;
+    height: 26px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+.main #userid{
+    margin-top: 20px;
+    margin-left: 15px;
+}
+.main #userpass{
+    margin-top: 10px;
+    margin-left: 15px;
+}
+.main button{
+    height: 25px;
+    width: 60%;
+    margin-top:15px;
+    margin-left: 60px;
+    border-radius: 10px;
+    color:#1B3C53; 
+    background-color: #D2C1B6 ;
+}
+
+.main #link {
+    margin-top: 30px;
+   
+
+}
+.main #link a{
+    margin-left: 70px;
+    text-decoration: none;
+    font-size: 12px;
+}
+.main #list{
+    margin-top: 50px;
+}
+
+.main #list li{
+
+ display: inline-block;
+ margin-left: 25px;
+}
+.main #list li a{
+    font-size: 12px;
+    padding: 5px;
+    
+    text-decoration: none;
+}
+
+input{
+    border-radius: 10px;
+   
+}
+
+.main #check{
+     margin-top: 10px;
+    margin-left: 10px;
+    font-size: 10px;
+}
+.main #check label{
+    margin-top: 10px;
+}
+a{
+    color:#456882;
+}
+.main #userid input:hover{
+    box-shadow: 0px 0px 8px #363636 ;
+    transition: 0.2s ease-in-out;
+   
+}
+.main #userpass input:hover{
+    box-shadow: 0px 0px 8px #363636 ;
+    transition: 0.2s ease-in-out;
+   
+}
+.main #check input:hover{
+    box-shadow: 0px 0px 8px #363636 ;
+    transition: 0.2s ease-in-out;
+   
+}
+.main button:hover{
+     box-shadow: 0px 0px 8px #363636 ;
+    transition: 0.2s ease-in-out;
+    background-color: #1B3C53; ;
+    color: #D2C1B6;
+}
+.main #link a:hover{
+     box-shadow: 0px 0px 8px #363636 ;
+    transition: 0.2s ease-in-out;
+}
+.main #list li a:hover{
+      box-shadow: 0px 0px 8px #363636 ;
+    transition: 0.2s ease-in-out;
+}
+
+
